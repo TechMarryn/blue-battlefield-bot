@@ -1,0 +1,19 @@
+{
+  "name": "bbf-bot",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Blue Battlefield Bot",
+  "license": "Undecided",
+  "author": "techmarryn",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "register": "node commands.js"
+  },
+  "dependencies": {
+    "discord-interactions": "^4.4.0",
+    "dotenv": "^17.2.3",
+    "express": "^4.22.1"
+  }
+}
